@@ -1,0 +1,652 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0b0b12;
+    color: white;
+}
+
+
+/* ================= NAVBAR ================= */
+
+header {
+    padding: 18px 7%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: #12121c;
+
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+
+    background: linear-gradient(
+        90deg,
+        #ff416c,
+        #ff9f00
+    );
+
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #ddd;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff416c;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.buttons button {
+    padding: 10px 17px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.login {
+    color: #ff416c;
+    background: transparent;
+    border: 2px solid #ff416c;
+}
+
+.book {
+    color: white;
+    background: linear-gradient(
+        90deg,
+        #ff416c,
+        #ff9f00
+    );
+
+    border: none;
+}
+
+
+/* ================= HERO ================= */
+
+.hero {
+    min-height: 530px;
+
+    padding: 70px 8%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background:
+        radial-gradient(
+            circle at 80% 40%,
+            #5c1534,
+            transparent 35%
+        ),
+        #0b0b12;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.small {
+    color: #ff9f00;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 60px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    display: block;
+
+    background: linear-gradient(
+        90deg,
+        #ff416c,
+        #ff9f00
+    );
+
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.hero-content > p {
+    color: #bbb;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.hero-btn {
+    margin-top: 25px;
+
+    padding: 15px 30px;
+
+    border: none;
+    border-radius: 30px;
+
+    background: linear-gradient(
+        90deg,
+        #ff416c,
+        #ff9f00
+    );
+
+    color: white;
+
+    font-size: 17px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    box-shadow: 0 10px 30px rgba(255, 65, 108, 0.3);
+}
+
+.hero-poster {
+    width: 300px;
+    height: 390px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 25px;
+
+    font-size: 130px;
+
+    background: linear-gradient(
+        145deg,
+        #ff416c,
+        #7b2ff7,
+        #00c6ff
+    );
+
+    box-shadow:
+        0 20px 50px rgba(0, 0, 0, 0.6);
+
+    transform: rotate(3deg);
+}
+
+
+/* ================= MOVIES ================= */
+
+.movies {
+    padding: 70px 8%;
+}
+
+.movies h2,
+.timings h2,
+.upcoming h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.movie-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.movie-card {
+    width: 250px;
+
+    padding: 15px;
+
+    background: #171722;
+
+    border-radius: 18px;
+
+    position: relative;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+
+    transition: 0.3s;
+}
+
+.movie-card:hover {
+    transform: translateY(-10px);
+}
+
+.poster {
+    height: 280px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 14px;
+
+    font-size: 90px;
+
+    margin-bottom: 18px;
+}
+
+.poster img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+.poster2 {
+    background: linear-gradient(
+        135deg,
+        #7b2ff7,
+        #f107a3
+    );
+}
+
+.poster3 {
+    background: linear-gradient(
+        135deg,
+        #00c6ff,
+        #0072ff
+    );
+}
+
+.poster4 {
+    background: linear-gradient(
+        135deg,
+        #ff9f00,
+        #ff416c
+    );
+}
+
+.movie-tag {
+    position: absolute;
+
+    top: 25px;
+    left: 25px;
+
+    padding: 5px 10px;
+
+    background: #ff416c;
+
+    border-radius: 10px;
+
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.movie-card h3 {
+    margin-bottom: 8px;
+}
+
+.genre {
+    color: #999;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.rating {
+    color: #ffc107;
+    margin-bottom: 8px;
+}
+
+.price {
+    color: #ff9f00;
+
+    font-size: 20px;
+
+    font-weight: bold;
+
+    margin-bottom: 15px;
+}
+
+.movie-card button {
+    width: 100%;
+
+    padding: 12px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: linear-gradient(
+        90deg,
+        #ff416c,
+        #ff9f00
+    );
+
+    color: white;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+
+/* ================= TIMINGS ================= */
+
+.timings {
+    padding: 70px 8%;
+
+    background: #12121c;
+}
+
+.timing-container {
+    display: flex;
+    justify-content: center;
+
+    gap: 25px;
+
+    flex-wrap: wrap;
+}
+
+.time-card {
+    width: 250px;
+
+    padding: 25px;
+
+    text-align: center;
+
+    background: #1c1c2b;
+
+    border-radius: 15px;
+
+    border: 1px solid #333;
+}
+
+.time-card h3 {
+    color: #ff416c;
+    margin-bottom: 15px;
+}
+
+.time-card p {
+    display: inline-block;
+
+    margin: 5px;
+
+    padding: 8px 12px;
+
+    background: #29293b;
+
+    border-radius: 8px;
+
+    color: #ddd;
+}
+
+
+/* ================= UPCOMING ================= */
+
+.upcoming {
+    padding: 70px 8%;
+}
+
+.upcoming-container {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 25px;
+
+    flex-wrap: wrap;
+}
+
+.upcoming-card {
+    width: 250px;
+
+    padding: 30px;
+
+    text-align: center;
+
+    background: linear-gradient(
+        135deg,
+        #20152d,
+        #161622
+    );
+
+    border-radius: 18px;
+
+    border: 1px solid #333;
+
+    transition: 0.3s;
+}
+
+.upcoming-card:hover {
+    transform: scale(1.05);
+}
+
+.upcoming-card div {
+    font-size: 70px;
+
+    margin-bottom: 15px;
+}
+
+.upcoming-card h3 {
+    margin-bottom: 8px;
+}
+
+.upcoming-card p {
+    color: #ff9f00;
+}
+
+
+/* ================= OFFER ================= */
+
+.offer {
+    margin: 50px 8%;
+
+    padding: 50px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    border-radius: 25px;
+
+    background: linear-gradient(
+        135deg,
+        #ff416c,
+        #7b2ff7
+    );
+}
+
+.offer h2 {
+    font-size: 40px;
+
+    margin: 10px 0;
+}
+
+.offer p {
+    margin: 8px 0;
+}
+
+.offer button {
+    margin-top: 15px;
+
+    padding: 12px 25px;
+
+    border: none;
+
+    border-radius: 25px;
+
+    background: white;
+
+    color: #7b2ff7;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+.offer-icon {
+    font-size: 100px;
+}
+
+
+/* ================= FEATURES ================= */
+
+.features {
+    padding: 60px 8%;
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 70px;
+
+    text-align: center;
+
+    background: #12121c;
+}
+
+.features div {
+    max-width: 250px;
+}
+
+.features span {
+    font-size: 40px;
+}
+
+.features h3 {
+    margin: 10px 0;
+}
+
+.features p {
+    color: #999;
+}
+
+
+/* ================= FOOTER ================= */
+
+footer {
+    padding: 50px 8%;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    background: #08080d;
+}
+
+footer div {
+    max-width: 250px;
+}
+
+footer h2,
+footer h3 {
+    margin-bottom: 15px;
+}
+
+footer a {
+    display: block;
+
+    color: #aaa;
+
+    text-decoration: none;
+
+    margin-bottom: 8px;
+}
+
+footer a:hover {
+    color: #ff416c;
+}
+
+footer p {
+    color: #aaa;
+    margin-bottom: 8px;
+}
+
+.copyright {
+    padding: 18px;
+
+    text-align: center;
+
+    background: #050507;
+
+    color: #777;
+
+    font-size: 14px;
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 800px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        flex-direction: column;
+
+        text-align: center;
+
+        gap: 50px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero-poster {
+        width: 230px;
+        height: 300px;
+
+        font-size: 100px;
+    }
+
+    .offer {
+        flex-direction: column;
+
+        text-align: center;
+
+        gap: 25px;
+    }
+
+    .features {
+        flex-direction: column;
+
+        align-items: center;
+
+        gap: 35px;
+    }
+
+    footer {
+        flex-direction: column;
+
+        gap: 30px;
+    }
+}
